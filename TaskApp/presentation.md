@@ -19,6 +19,9 @@ style: |
 
 **Problem Statement & Creative Approach**
 *Prepared by Himanshu Yadav*
+*Web Developer*
+
+[GitHub Repository](https://github.com/himanshukoshliya51-code/taskmaster-web-app)
 
 ---
 
@@ -90,7 +93,29 @@ It proves the ability to deliver not just functional code, but a complete, polis
 
 ---
 
+# App Showcase - Dashboard Overview
+
+![width:900px](assets/media__1772269343245.png)
+
+---
+
+# App Showcase - Intuitive Task Creation
+
+![width:900px](assets/media__1772269353710.png)
+
+---
+
+# App Showcase - Dynamic Filtering
+
+![width:450px](assets/media__1772269357176.png) ![width:450px](assets/media__1772269394307.png)
+
+---
+
+
 # Thank You
 
 **TaskMaster**
 *Empowering Productivity*
+
+**Himanshu Yadav** | *Web Developer*
+[View Source Code on GitHub](https://github.com/himanshukoshliya51-code/taskmaster-web-app)
